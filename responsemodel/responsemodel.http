@@ -1,0 +1,6 @@
+@responsemodel_HostAddress = http://localhost:5153
+
+GET {{responsemodel_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

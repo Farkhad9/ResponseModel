@@ -1,0 +1,227 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\responsemodel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|c:\\users\\user\\desktop\\responsemodel\\responsemodel\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|solutionrelative:responsemodel\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|c:\\users\\user\\desktop\\responsemodel\\responsemodel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|solutionrelative:responsemodel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|c:\\users\\user\\desktop\\responsemodel\\responsemodel\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|solutionrelative:responsemodel\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|c:\\users\\user\\desktop\\responsemodel\\responsemodel\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|solutionrelative:responsemodel\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|c:\\users\\user\\desktop\\responsemodel\\responsemodel\\responsemodel.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|solutionrelative:responsemodel\\responsemodel.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|c:\\users\\user\\desktop\\responsemodel\\responsemodel\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|solutionrelative:responsemodel\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|c:\\users\\user\\desktop\\responsemodel\\responsemodel\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|solutionrelative:responsemodel\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|c:\\users\\user\\desktop\\responsemodel\\responsemodel\\dtos\\request\\createbookrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|solutionrelative:responsemodel\\dtos\\request\\createbookrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|c:\\users\\user\\desktop\\responsemodel\\responsemodel\\dtos\\response\\bookresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|solutionrelative:responsemodel\\dtos\\response\\bookresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|c:\\users\\user\\desktop\\responsemodel\\responsemodel\\dtos\\response\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|solutionrelative:responsemodel\\dtos\\response\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|c:\\users\\user\\desktop\\responsemodel\\responsemodel\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFD4AB3-E496-6A24-112C-80B25590B34C}|responsemodel\\responsemodel.csproj|solutionrelative:responsemodel\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ValidationException.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Exceptions\\ValidationException.cs",
+              "RelativeDocumentMoniker": "responsemodel\\Exceptions\\ValidationException.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Exceptions\\ValidationException.cs",
+              "RelativeToolTip": "responsemodel\\Exceptions\\ValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T07:29:07.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "responsemodel\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "responsemodel\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T07:28:32.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "responsemodel\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Middleware\\ExceptionHandlingMiddleware.cs*",
+              "RelativeToolTip": "responsemodel\\Middleware\\ExceptionHandlingMiddleware.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T07:27:24.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "responsemodel\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Properties\\launchSettings.json",
+              "RelativeToolTip": "responsemodel\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-30T06:42:33.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Program.cs",
+              "RelativeDocumentMoniker": "responsemodel\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Program.cs",
+              "RelativeToolTip": "responsemodel\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T06:41:55.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "responsemodel\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "responsemodel\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAuwHcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T06:40:58.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateBookRequest.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Dtos\\Request\\CreateBookRequest.cs",
+              "RelativeDocumentMoniker": "responsemodel\\Dtos\\Request\\CreateBookRequest.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Dtos\\Request\\CreateBookRequest.cs",
+              "RelativeToolTip": "responsemodel\\Dtos\\Request\\CreateBookRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T06:40:16.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "responsemodel",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\responsemodel.csproj",
+              "RelativeDocumentMoniker": "responsemodel\\responsemodel.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\responsemodel.csproj",
+              "RelativeToolTip": "responsemodel\\responsemodel.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-30T06:36:55.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookResponse.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Dtos\\Response\\BookResponse.cs",
+              "RelativeDocumentMoniker": "responsemodel\\Dtos\\Response\\BookResponse.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Dtos\\Response\\BookResponse.cs",
+              "RelativeToolTip": "responsemodel\\Dtos\\Response\\BookResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T06:39:35.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Dtos\\Response\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "responsemodel\\Dtos\\Response\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Dtos\\Response\\ApiResponse.cs",
+              "RelativeToolTip": "responsemodel\\Dtos\\Response\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T06:37:23.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "responsemodel\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\responsemodel\\responsemodel\\Models\\Book.cs",
+              "RelativeToolTip": "responsemodel\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T06:35:28.326Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
